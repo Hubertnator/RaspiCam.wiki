@@ -8,4 +8,4 @@ In this repository there are two main branches as of today. The master branch, w
 
 * The camera class (for now found in camera.py) and the camera controller (found in main.py) are done.
 * The main focus is to finish the CameraLED class, and a configuration file that the camera controller reads.
-* Secondary things to work on are: [Tkinter GUI](https://github.com/Hubertnator/RaspiCam/issues/2), [time accuracy](https://github.com/Hubertnator/RaspiCam/issues/4) and a Camera Controller class.
+* Secondary things to work on are: [Tkinter GUI](https://github.com/Hubertnator/RaspiCam/issues/1), [time accuracy](https://github.com/Hubertnator/RaspiCam/issues/4) and a Camera Controller class.
