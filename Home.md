@@ -1,4 +1,4 @@
-# ## Welcome to the RaspiCam wiki!
+# Welcome to the RaspiCam wiki!
 
 RaspiCam is a program that will allow to turn your Raspberry Pi into a surveillance camera. It is currently in the development phase, with a beta release planned for March/April and the stable release planned for May 2020.
 
