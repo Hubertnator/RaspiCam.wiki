@@ -4,6 +4,8 @@ RaspiCam is a program that will allow to turn your Raspberry Pi into a surveilla
 
 In this repository there are two main branches as of today. The master branch, which contains stable code, and the  v0.1 branch which is a test branch that is merged with the master branch after a stable commit. Usually, the branch is merged every 1-2 weeks.
 
+# DUE TO THE CORONAVIRUS PANDEMIC, THE BETA WILL BE POSTPONED TO AROUND JUNE-AUGUST 2020
+
 ## Progress on the project:
 
 * The camera class (for now found in camera.py) and the camera controller (found in main.py) are done.
